@@ -1,0 +1,517 @@
+aej
+	c	()V	vc
+aem
+	c	()V	vc
+aey
+	c	()V	vc
+afb
+	a	()V	java/lang/InterruptedException
+akz
+	a	()I	java/io/IOException
+	close	()V	java/io/IOException
+	read	()I	java/io/IOException
+	read	([B)I	java/io/IOException
+	read	([BII)I	java/io/IOException
+ala
+	close	()V	java/io/IOException
+	flush	()V	java/io/IOException
+	write	(I)V	java/io/IOException
+	write	([B)V	java/io/IOException
+	write	([BII)V	java/io/IOException
+alm
+	a	(Lamd;Ljava/io/Writer;)V	java/io/IOException
+	a	(Lana;Ljava/io/Writer;)V	java/io/IOException
+als
+	a	(Ljava/io/Reader;)Lana;	java/io/IOException	ane
+	a	(Ljava/lang/String;)Lana;	ane
+an
+	a	(Ljava/util/Properties;Ljava/lang/String;)V	java/io/IOException
+ang
+	a	()I	java/io/IOException
+	a	(C)V	java/io/IOException
+	b	([C)I	java/io/IOException
+anh
+	a	(Lang;)Ljava/lang/String;	java/io/IOException	ane
+	a	(Lang;Lanf;)V	java/io/IOException	ane
+	a	(Ljava/io/Reader;Lanf;)V	java/io/IOException	ane
+	b	(Lang;)Ljava/lang/String;	java/io/IOException	ane
+	b	(Lang;Lanf;)V	java/io/IOException	ane
+	c	(Lang;)C	java/io/IOException	ane
+	c	(Lang;Lanf;)V	java/io/IOException	ane
+	d	(Lang;)C	java/io/IOException	ane
+	d	(Lang;Lanf;)V	java/io/IOException	ane
+	e	(Lang;)Ljava/lang/String;	java/io/IOException
+	f	(Lang;)Ljava/lang/String;	java/io/IOException	ane
+	g	(Lang;)Ljava/lang/String;	java/io/IOException	ane
+	h	(Lang;)Ljava/lang/String;	java/io/IOException
+	i	(Lang;)Ljava/lang/String;	java/io/IOException	ane
+	j	(Lang;)C	java/io/IOException	ane
+	k	(Lang;)I	java/io/IOException	ane
+	l	(Lang;)I	java/io/IOException
+anj
+	a	(Ljava/net/URL;Ljava/io/File;J)V	java/io/IOException
+anz
+	call	()Ljava/lang/Object;	java/lang/Exception
+ao
+	a	(Ljava/io/DataInput;)V	java/io/IOException
+	a	(Ljava/io/DataOutput;)V	java/io/IOException
+aoa
+	call	()Ljava/lang/Object;	java/lang/Exception
+aob
+	call	()Ljava/lang/Object;	java/lang/Exception
+aoc
+	call	()Ljava/lang/Object;	java/lang/Exception
+aod
+	call	()Ljava/lang/Object;	java/lang/Exception
+aoe
+	call	()Ljava/lang/Object;	java/lang/Exception
+ap
+	a	(Ljava/io/DataInput;)V	java/io/IOException
+	a	(Ljava/io/DataOutput;)V	java/io/IOException
+apm
+	b	(Laud;)V	java/io/IOException
+aq
+	a	(Ljava/io/DataInput;)V	java/io/IOException
+	a	(Ljava/io/DataOutput;)V	java/io/IOException
+ar
+	a	(Ljava/io/DataInput;)V	java/io/IOException
+	a	(Ljava/io/DataOutput;)V	java/io/IOException
+as
+	a	(Ljava/io/DataInput;)V	java/io/IOException
+	a	(Ljava/io/DataOutput;)V	java/io/IOException
+at
+	a	(Ljava/io/DataInput;)V	java/io/IOException
+	a	(Ljava/io/DataOutput;)V	java/io/IOException
+ato
+	<init>	(Lnet/minecraft/client/Minecraft;Layq;)V	java/io/IOException
+	<init>	(Lnet/minecraft/client/Minecraft;Ljava/lang/String;I)V	java/io/IOException
+	a	(Ljava/lang/String;)Ljava/lang/String;	java/io/UnsupportedEncodingException
+atx
+	call	()Ljava/lang/Object;	java/lang/Exception
+aty
+	call	()Ljava/lang/Object;	java/lang/Exception
+au
+	a	(Ljava/io/DataInput;)V	java/io/IOException
+	a	(Ljava/io/DataOutput;)V	java/io/IOException
+av
+	a	(Ljava/io/DataInput;)V	java/io/IOException
+	a	(Ljava/io/DataOutput;)V	java/io/IOException
+avy
+	a	(Ljava/io/InputStream;)Ljava/awt/image/BufferedImage;	java/io/IOException
+aw
+	a	(Ljava/io/DataInput;)V	java/io/IOException
+	a	(Ljava/io/DataOutput;)V	java/io/IOException
+ax
+	a	(Ljava/io/DataInput;)V	java/io/IOException
+	a	(Ljava/io/DataOutput;)V	java/io/IOException
+ay
+	a	(Laq;)[B	java/io/IOException
+	a	(Laq;Ljava/io/DataOutput;)V	java/io/IOException
+	a	(Laq;Ljava/io/File;)V	java/io/IOException
+	a	(Laq;Ljava/io/OutputStream;)V	java/io/IOException
+	a	(Ljava/io/DataInput;)Laq;	java/io/IOException
+	a	(Ljava/io/File;)Laq;	java/io/IOException
+	a	(Ljava/io/InputStream;)Laq;	java/io/IOException
+	a	([B)Laq;	java/io/IOException
+	b	(Laq;Ljava/io/File;)V	java/io/IOException
+ayq
+	c	()Z	java/lang/Exception
+ayr
+	call	()Ljava/lang/Object;	java/lang/Exception
+ays
+	call	()Ljava/lang/Object;	java/lang/Exception
+ayt
+	<init>	(Layq;)V	java/io/IOException
+	c	()Ljava/lang/String;	java/io/IOException
+ayw
+	<init>	(Layx;)V	java/io/IOException
+ayy
+	<init>	(Ljava/lang/String;Ljava/lang/String;)V	java/net/SocketException
+az
+	a	(Ljava/io/DataInput;)V	java/io/IOException
+	a	(Ljava/io/DataOutput;)V	java/io/IOException
+azi
+	openInputStream	()Ljava/io/InputStream;	java/io/IOException
+azj
+	read	()I	java/io/IOException
+	read	([BII)I	java/io/IOException
+azp
+	a	(Ljava/util/Map;Ljava/io/File;Ljava/io/File;Ljava/io/File;)V	java/io/IOException
+b
+	call	()Ljava/lang/Object;	java/lang/Exception
+ba
+	a	(Ljava/io/DataInput;)V	java/io/IOException
+	a	(Ljava/io/DataOutput;)V	java/io/IOException
+bb
+	a	(Lbb;Ljava/io/DataOutput;)V	java/io/IOException
+	a	(Ljava/io/DataInput;)V	java/io/IOException
+	a	(Ljava/io/DataOutput;)V	java/io/IOException
+	b	(Ljava/io/DataInput;)Lbb;	java/io/IOException
+be
+	<init>	(Ljava/net/Socket;Ljava/lang/String;Ldf;)V	java/io/IOException
+	<init>	(Ljava/net/Socket;Ljava/lang/String;Ldf;Ljava/security/PrivateKey;)V	java/io/IOException
+	j	()V	java/io/IOException
+	k	()V	java/io/IOException
+bj
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+bk
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+bl
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+bm
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+bn
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+bo
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+bp
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+bq
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+br
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+bs
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+bt
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+bu
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+bv
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+bw
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+bx
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+by
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+bz
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+c
+	call	()Ljava/lang/Object;	java/lang/Exception
+ca
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+cb
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+cc
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+cd
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+ce
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+cf
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+cg
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+ch
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+ci
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+cj
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+ck
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+cl
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+cm
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+cn
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+co
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+com/jcraft/jorbis/VorbisFile
+	<init>	(Ljava/io/InputStream;[BI)V	com/jcraft/jorbis/JOrbisException
+	<init>	(Ljava/lang/String;)V	com/jcraft/jorbis/JOrbisException
+	close	()V	java/io/IOException
+	get_prev_page	(Lcom/jcraft/jogg/Page;)I	com/jcraft/jorbis/JOrbisException
+	open	(Ljava/io/InputStream;[BI)I	com/jcraft/jorbis/JOrbisException
+	open_callbacks	(Ljava/io/InputStream;[BI)I	com/jcraft/jorbis/JOrbisException
+	open_seekable	()I	com/jcraft/jorbis/JOrbisException
+	prefetch_all_headers	(Lcom/jcraft/jorbis/Info;Lcom/jcraft/jorbis/Comment;I)V	com/jcraft/jorbis/JOrbisException
+com/jcraft/jorbis/VorbisFile$SeekableInputStream
+	<init>	(Lcom/jcraft/jorbis/VorbisFile;Ljava/lang/String;)V	java/io/FileNotFoundException
+	available	()I	java/io/IOException
+	close	()V	java/io/IOException
+	getLength	()J	java/io/IOException
+	read	()I	java/io/IOException
+	read	([B)I	java/io/IOException
+	read	([BII)I	java/io/IOException
+	seek	(J)V	java/io/IOException
+	skip	(J)J	java/io/IOException
+	tell	()J	java/io/IOException
+cp
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+cq
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+cs
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+ct
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+cu
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+cv
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+cw
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+cx
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+cy
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+cz
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+d
+	call	()Ljava/lang/Object;	java/lang/Exception
+da
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+db
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+dc
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+dd
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+de
+	a	(Laq;Ljava/io/DataOutputStream;)V	java/io/IOException
+	a	(Lde;Ljava/io/DataOutputStream;)V	java/io/IOException
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataInputStream;I)Ljava/lang/String;	java/io/IOException
+	a	(Ljava/io/DataInputStream;Z)Lde;	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;[B)V	java/io/IOException
+	a	(Ljava/lang/String;Ljava/io/DataOutputStream;)V	java/io/IOException
+	a	(Lrp;Ljava/io/DataOutputStream;)V	java/io/IOException
+	b	(Ljava/io/DataInputStream;)[B	java/io/IOException
+	c	(Ljava/io/DataInputStream;)Lrp;	java/io/IOException
+	d	(Ljava/io/DataInputStream;)Laq;	java/io/IOException
+dg
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+dh
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+di
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+dj
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+dl
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+dm
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+dn
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+do
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+dp
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+dq
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+dr
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+ds
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+dt
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+du
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+dv
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+dw
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+dx
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+dy
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+dz
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+e
+	call	()Ljava/lang/Object;	java/lang/Exception
+ea
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+eb
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+ec
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+ed
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+ee
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+ef
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+eg
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+eh
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+ei
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+ej
+	a	(Ljava/io/DataInputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+et
+	call	()Ljava/lang/Object;	java/lang/Exception
+eu
+	call	()Ljava/lang/Object;	java/lang/Exception
+ev
+	call	()Ljava/lang/Object;	java/lang/Exception
+f
+	call	()Ljava/lang/Object;	java/lang/Exception
+fx
+	c	()Z	java/lang/Exception
+g
+	call	()Ljava/lang/Object;	java/lang/Exception
+ga
+	call	()Ljava/lang/Object;	java/lang/Exception
+gb
+	<init>	(Lnet/minecraft/server/MinecraftServer;Ljava/net/InetAddress;I)V	java/io/IOException
+gc
+	<init>	(Lhe;Ljava/net/InetAddress;I)V	java/io/IOException
+gp
+	a	()V	vc
+gv
+	a	()V	vc
+	a	(ZLiq;)V	vc
+hb
+	<init>	(Lnet/minecraft/server/MinecraftServer;Ljava/net/Socket;Ljava/lang/String;)V	java/io/IOException
+he
+	<init>	(Lnet/minecraft/server/MinecraftServer;)V	java/io/IOException
+hf
+	a	(I)V	java/io/IOException
+	a	(Ljava/lang/String;)V	java/io/IOException
+	a	(S)V	java/io/IOException
+	a	([B)V	java/io/IOException
+hj
+	a	(Ljava/net/DatagramPacket;)Z	java/io/IOException
+	a	([BLjava/net/DatagramPacket;)V	java/io/IOException
+	b	(Ljava/net/DatagramPacket;)[B	java/io/IOException
+	d	(Ljava/net/DatagramPacket;)V	java/io/IOException
+hl
+	a	(IILjava/lang/String;)V	java/io/IOException
+	a	(ILjava/lang/String;)V	java/io/IOException
+	f	()V	java/io/IOException
+ic
+	a	()I	java/io/IOException
+kg
+	a	(Ljava/io/DataInputStream;)Ljava/util/List;	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+	a	(Ljava/io/DataOutputStream;Lkh;)V	java/io/IOException
+	a	(Ljava/util/List;Ljava/io/DataOutputStream;)V	java/io/IOException
+net/minecraft/client/Minecraft
+	I	()V	org/lwjgl/LWJGLException
+	a	()V	org/lwjgl/LWJGLException
+net/minecraft/server/MinecraftServer
+	c	()Z	java/lang/Exception
+paulscode/sound/Library
+	<init>	()V	paulscode/sound/SoundSystemException
+	init	()V	paulscode/sound/SoundSystemException
+paulscode/sound/SoundSystem
+	<init>	(Ljava/lang/Class;)V	paulscode/sound/SoundSystemException
+	init	(Ljava/lang/Class;)V	paulscode/sound/SoundSystemException
+	newLibrary	(Ljava/lang/Class;)Z	paulscode/sound/SoundSystemException
+	switchLibrary	(Ljava/lang/Class;)Z	paulscode/sound/SoundSystemException
+paulscode/sound/SoundSystemConfig
+	addLibrary	(Ljava/lang/Class;)V	paulscode/sound/SoundSystemException
+	setCodec	(Ljava/lang/String;Ljava/lang/Class;)V	paulscode/sound/SoundSystemException
+paulscode/sound/Vector3D
+	clone	()Ljava/lang/Object;	java/lang/CloneNotSupportedException
+paulscode/sound/codecs/CodecJOrbis
+	openInputStream	()Ljava/io/InputStream;	java/io/IOException
+	readHeader	()Z	java/io/IOException
+paulscode/sound/libraries/LibraryJavaSound
+	<init>	()V	paulscode/sound/SoundSystemException
+	init	()V	paulscode/sound/SoundSystemException
+	setMixer	(Ljavax/sound/sampled/Mixer;)V	paulscode/sound/SoundSystemException
+paulscode/sound/libraries/LibraryLWJGLOpenAL
+	<init>	()V	paulscode/sound/SoundSystemException
+	init	()V	paulscode/sound/SoundSystemException
+up
+	a	(Ljava/io/DataInputStream;)Lup;	java/io/IOException
+	a	(Ljava/io/DataOutputStream;)V	java/io/IOException
+ux
+	B	()V	vc
+uy
+	call	()Ljava/lang/Object;	java/lang/Exception
+uz
+	call	()Ljava/lang/Object;	java/lang/Exception
+va
+	call	()Ljava/lang/Object;	java/lang/Exception
+wy
+	a	(Lux;II)Lwt;	java/io/IOException
+	a	(Lux;Lwt;)V	java/io/IOException	vc
+xd
+	a	(III)V	java/io/IOException
+	a	(I[BI)V	java/io/IOException
+	b	(III)V	java/io/IOException
+	c	()V	java/io/IOException
+xg
+	a	(Lux;II)Lwt;	java/io/IOException
+	a	(Lux;Lwt;)V	java/io/IOException	vc
+	a	(Lxh;)V	java/io/IOException
